@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Sunilkj8/LC-solved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Sunilkj8/LC-solved/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3828-final-element-after-subarray-deletions](https://github.com/Sunilkj8/LC-solved/tree/master/3828-final-element-after-subarray-deletions) |
+| [3848-check-digitorial-permutation](https://github.com/Sunilkj8/LC-solved/tree/master/3848-check-digitorial-permutation) |
 | [3870-count-commas-in-range](https://github.com/Sunilkj8/LC-solved/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sunilkj8/LC-solved/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sunilkj8/LC-solved/tree/master/0992-subarrays-with-k-different-integers) |
 | [3713-longest-balanced-substring-i](https://github.com/Sunilkj8/LC-solved/tree/master/3713-longest-balanced-substring-i) |
+| [3848-check-digitorial-permutation](https://github.com/Sunilkj8/LC-solved/tree/master/3848-check-digitorial-permutation) |
 ## Bit Manipulation
 |  |
 | ------- |
