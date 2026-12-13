@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/Sunilkj8/LC-solved/tree/master/0647-palindromic-substrings) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Sunilkj8/LC-solved/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/Sunilkj8/LC-solved/tree/master/1759-count-number-of-homogenous-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Sunilkj8/LC-solved/tree/master/1844-replace-all-digits-with-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Sunilkj8/LC-solved/tree/master/3713-longest-balanced-substring-i) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Sunilkj8/LC-solved/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Sunilkj8/LC-solved/tree/master/3955-valid-binary-strings-with-cost-limit) |
