@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sunilkj8/LC-solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Sunilkj8/LC-solved/tree/master/0005-longest-palindromic-substring) |
+| [0071-simplify-path](https://github.com/Sunilkj8/LC-solved/tree/master/0071-simplify-path) |
 | [0187-repeated-dna-sequences](https://github.com/Sunilkj8/LC-solved/tree/master/0187-repeated-dna-sequences) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sunilkj8/LC-solved/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Sunilkj8/LC-solved/tree/master/0567-permutation-in-string) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/Sunilkj8/LC-solved/tree/master/0071-simplify-path) |
 | [0496-next-greater-element-i](https://github.com/Sunilkj8/LC-solved/tree/master/0496-next-greater-element-i) |
 | [3834-merge-adjacent-equal-elements](https://github.com/Sunilkj8/LC-solved/tree/master/3834-merge-adjacent-equal-elements) |
 ## Number Theory
