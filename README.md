@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Sunilkj8/LC-solved/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Sunilkj8/LC-solved/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/Sunilkj8/LC-solved/tree/master/2537-count-the-number-of-good-subarrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sunilkj8/LC-solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Sunilkj8/LC-solved/tree/master/3713-longest-balanced-substring-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sunilkj8/LC-solved/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Sunilkj8/LC-solved/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Sunilkj8/LC-solved/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/Sunilkj8/LC-solved/tree/master/1759-count-number-of-homogenous-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sunilkj8/LC-solved/tree/master/1844-replace-all-digits-with-characters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sunilkj8/LC-solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Sunilkj8/LC-solved/tree/master/3713-longest-balanced-substring-i) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Sunilkj8/LC-solved/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/Sunilkj8/LC-solved/tree/master/3955-valid-binary-strings-with-cost-limit) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Sunilkj8/LC-solved/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Sunilkj8/LC-solved/tree/master/0860-lemonade-change) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Sunilkj8/LC-solved/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sunilkj8/LC-solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sunilkj8/LC-solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Sunilkj8/LC-solved/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 ## Tree
@@ -270,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sunilkj8/LC-solved/tree/master/0992-subarrays-with-k-different-integers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sunilkj8/LC-solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3713-longest-balanced-substring-i](https://github.com/Sunilkj8/LC-solved/tree/master/3713-longest-balanced-substring-i) |
 | [3848-check-digitorial-permutation](https://github.com/Sunilkj8/LC-solved/tree/master/3848-check-digitorial-permutation) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/Sunilkj8/LC-solved/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
@@ -306,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/Sunilkj8/LC-solved/tree/master/0922-sort-array-by-parity-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sunilkj8/LC-solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Sunilkj8/LC-solved/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sunilkj8/LC-solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sunilkj8/LC-solved/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sunilkj8/LC-solved/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Rolling Hash
