@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Sunilkj8/LC-solved/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/Sunilkj8/LC-solved/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Sunilkj8/LC-solved/tree/master/0496-next-greater-element-i) |
+| [0518-coin-change-ii](https://github.com/Sunilkj8/LC-solved/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Sunilkj8/LC-solved/tree/master/0560-subarray-sum-equals-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sunilkj8/LC-solved/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/Sunilkj8/LC-solved/tree/master/0860-lemonade-change) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Sunilkj8/LC-solved/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Sunilkj8/LC-solved/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Sunilkj8/LC-solved/tree/master/0509-fibonacci-number) |
+| [0518-coin-change-ii](https://github.com/Sunilkj8/LC-solved/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/Sunilkj8/LC-solved/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sunilkj8/LC-solved/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Sunilkj8/LC-solved/tree/master/0931-minimum-falling-path-sum) |
@@ -273,11 +275,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Sunilkj8/LC-solved/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Sunilkj8/LC-solved/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Sunilkj8/LC-solved/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/Sunilkj8/LC-solved/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/Sunilkj8/LC-solved/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sunilkj8/LC-solved/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Sunilkj8/LC-solved/tree/master/0518-coin-change-ii) |
 ## Manacher
 |  |
 | ------- |
